@@ -95,6 +95,8 @@ Query strings are not part of the route path.
 
 ### Route paths based on strings
 
+String paths match literal request paths. These paths match subject to the router's case-sensitivity and trailing-slash settings; case-insensitive, non-strict matching is the default (for more information, see [application settings](/{{ page.lang }}/5x/api.html#app.settings.table)).
+
 This route path will match requests to the root route, `/`.
 
 ```js
